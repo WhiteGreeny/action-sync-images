@@ -1,1 +1,2 @@
-rustfs/rustfs:1.0.7
+eclipse-temurin:25
+eclipse-temurin:25-jre
